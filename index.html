@@ -332,6 +332,23 @@ footer{border-top:3px solid var(--gold)}
 .hist blockquote{font-family:var(--serif);font-weight:600;text-transform:uppercase;font-size:clamp(21px,3.4vw,30px);line-height:1.35;color:var(--gold2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 6px;margin:24px 0;text-align:center}
 .hist strong{color:var(--gold2)}
 .hist-sign{text-align:right;letter-spacing:.28em;font-size:13px!important;color:var(--gold2)!important}
+
+/* MI HISTORIA REDISENO EDITORIAL */
+#historia{background:radial-gradient(ellipse 70% 40% at 50% 0%,rgba(176,141,87,.16),transparent 60%),#050505}
+.hist-hero{position:relative;max-width:1060px;margin:0 auto 44px;border:1px solid var(--line);overflow:hidden}
+.hist-hero img{width:100%;max-height:560px;object-fit:cover;object-position:center 28%}
+.hist-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.92),transparent 55%)}
+.hist-hero-txt{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:28px;text-align:center}
+.hist-hero-txt span{display:block;font-family:var(--sans);letter-spacing:.42em;font-size:12px;color:var(--gold2)}
+.hist-hero-txt strong{display:block;font-family:var(--serif);font-weight:700;text-transform:uppercase;font-size:clamp(30px,6vw,58px);color:#fff;line-height:1.05;margin-top:8px}
+.hist-wrap{max-width:920px;counter-reset:cap;position:relative}
+.hist-wrap::before{content:"";position:absolute;left:27px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--gold),rgba(176,141,87,.08))}
+.hist{position:relative;margin-left:64px;background:linear-gradient(160deg,#101012,#080809);border:1px solid #2b2b2e;border-left:1px solid #2b2b2e;padding:clamp(28px,5vw,52px);box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.hist::before{counter-increment:cap;content:counter(cap,decimal-leading-zero);position:absolute;left:-64px;top:26px;width:54px;height:54px;display:grid;place-items:center;background:#050505;border:2px solid var(--gold);color:var(--gold2);font-family:var(--serif);font-weight:700;font-size:19px}
+.hist h3{font-size:clamp(27px,4.6vw,42px);border-bottom:2px solid var(--gold);padding-bottom:16px}
+.hist p:first-of-type::first-letter{font-family:var(--serif);font-weight:700;font-size:3.1em;line-height:.85;float:left;padding:6px 12px 0 0;color:var(--gold2)}
+.hist blockquote{background:rgba(176,141,87,.08);border:1px solid var(--line);padding:26px 18px}
+@media(max-width:640px){.hist{margin-left:44px;padding:24px 20px}.hist::before{left:-44px;width:38px;height:38px;font-size:15px}.hist-wrap::before{left:18px}}
 </style>
 </head>
 <body>
@@ -422,6 +439,7 @@ footer{border-top:3px solid var(--gold)}
     <div class="divider" aria-hidden="true"><i></i></div>
     <p class="hist-sub">ALMA Y LENTE · LA FOTOGRAFÍA QUE NACE DEL ALMA</p>
   </div>
+  <div class="hist-hero"><img src="assets/hector-foto.png" alt="Héctor frente a la Catedral"><div class="hist-hero-txt"><span>DESDE UN CELULAR</span><strong>HASTA ALMA Y LENTE</strong></div></div>
   <div class="hist-wrap">
     <article class="hist reveal">
       <h3>Hay momentos que llegan sin avisar</h3>
