@@ -349,6 +349,10 @@ footer{border-top:3px solid var(--gold)}
 .hist p:first-of-type::first-letter{font-family:var(--serif);font-weight:700;font-size:3.1em;line-height:.85;float:left;padding:6px 12px 0 0;color:var(--gold2)}
 .hist blockquote{background:rgba(176,141,87,.08);border:1px solid var(--line);padding:26px 18px}
 @media(max-width:640px){.hist{margin-left:44px;padding:24px 20px}.hist::before{left:-44px;width:38px;height:38px;font-size:15px}.hist-wrap::before{left:18px}}
+
+.hist-open-wrap{text-align:center;margin-top:8px}
+.hist-open{font-size:17px;padding:18px 42px}
+.hist-body{margin-top:44px}
 </style>
 </head>
 <body>
@@ -439,6 +443,8 @@ footer{border-top:3px solid var(--gold)}
     <div class="divider" aria-hidden="true"><i></i></div>
     <p class="hist-sub">ALMA Y LENTE · LA FOTOGRAFÍA QUE NACE DEL ALMA</p>
   </div>
+  <div class="hist-open-wrap"><button class="btn solid hist-open" id="histOpen" aria-expanded="false">Leer mi historia</button></div>
+  <div class="hist-body" id="histBody" hidden>
   <div class="hist-hero"><img src="assets/hector-foto.png" alt="Héctor frente a la Catedral"><div class="hist-hero-txt"><span>DESDE UN CELULAR</span><strong>HASTA ALMA Y LENTE</strong></div></div>
   <div class="hist-wrap">
     <article class="hist reveal">
@@ -492,6 +498,7 @@ footer{border-top:3px solid var(--gold)}
       <blockquote>Porque una cámara puede capturar un rostro…<br>Pero cuando una imagen nace del alma, puede capturar una vida.</blockquote>
       <p class="hist-sign">— HÉCTOR · ALMA Y LENTE</p>
     </article>
+  </div>
   </div>
 </section>
 
@@ -784,6 +791,9 @@ document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
     });
   }
 })();
+</script>
+<script>
+document.getElementById("histOpen").addEventListener("click",function(){var b=document.getElementById("histBody");var open=b.hidden;b.hidden=!open;this.setAttribute("aria-expanded",open);this.textContent=open?"Cerrar mi historia":"Leer mi historia";if(open){b.scrollIntoView({behavior:"smooth",block:"start"});}});
 </script>
 </body>
 </html>
