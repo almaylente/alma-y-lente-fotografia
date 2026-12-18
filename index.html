@@ -385,6 +385,13 @@ form{background:#0a0a0b;border:1px solid #2b2b2e;padding:clamp(22px,4vw,38px);bo
 footer{padding-top:72px}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.card:last-child{grid-column:span 2}.card:last-child .ph{aspect-ratio:16/10}}
 @media(max-width:640px){.hero-inner{margin:0 12px 44px}.band-inner{margin:0 12px}}
+
+/* SIN FILTROS: FOTOS TAL CUAL */
+img{filter:none!important}
+.hero-slide::after{background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 40%)!important}
+.band::after{background:linear-gradient(0deg,rgba(0,0,0,.45),transparent 45%)!important}
+.about .photo::after{display:none!important}
+.hist-hero::after{background:linear-gradient(0deg,rgba(0,0,0,.75),transparent 45%)!important}
 </style>
 </head>
 <body>
