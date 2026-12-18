@@ -9,7 +9,7 @@
 <meta name="description" content="Alma y Lente Fotografía. Retratos con alma en CDMX: quinceañeras, novias, retrato de mujer y hombre, y sesiones de temporada.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:'Great Vibes';src:url(assets/great-vibes.ttf) format('truetype');font-weight:400;font-display:swap}
 :root{color-scheme:dark;--black:#070304;--ink:#0d0507;--wine:#4a0714;--wine2:#6d0d20;--gold:#c9a45c;--gold2:#e8cf96;--cream:#f3e7d3;--muted:#cbb99e;--line:rgba(201,164,92,.45);--serif:"Cormorant Garamond",Georgia,serif;--script:"Great Vibes",cursive;--sans:"Jost",system-ui,sans-serif}
@@ -265,6 +265,31 @@ input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px rgba(217,185,108,.1
 .reveal.in{opacity:1;transform:none}
 footer{background:radial-gradient(ellipse 62% 130% at 50% 135%,rgba(122,14,36,.82),transparent 72%),#030102}
 @media(prefers-reduced-motion:reduce){.hero-slide img,.band img.bg{animation:none}.reveal{opacity:1;transform:none}}
+
+/* VARONIL */
+:root{--black:#050505;--ink:#0b0b0c;--wine:#1a1a1c;--wine2:#26262a;--gold:#b08d57;--gold2:#d6b98a;--cream:#f2f0eb;--muted:#a8a29a;--line:rgba(176,141,87,.5);--serif:"Oswald",Impact,sans-serif;--script:"Oswald",Impact,sans-serif;--sans:"Inter",system-ui,sans-serif}
+body{font-family:var(--sans)}
+.rose{display:none!important}
+.logo .name{font-family:var(--serif);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(20px,2.4vw,28px)}
+.hero{background:radial-gradient(ellipse 80% 70% at 85% 30%,#232326 0%,#0d0d0e 55%,#050505 100%)}
+.hero h1{font-family:var(--serif);font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+.hero h1 .alma{font-family:var(--serif);font-weight:700;font-size:1em;text-transform:uppercase}
+.sec-head h2,.band h2{font-family:var(--serif);font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.sec-head h2 .script{font-family:var(--serif);font-weight:700;font-size:1em;text-transform:uppercase}
+.about h2,.contact h2,.modal-head h3,.svc-phrase,.foot-mid span{font-family:var(--serif);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.btn{border-radius:2px;text-transform:uppercase;letter-spacing:.14em;font-weight:600}
+.btn.solid{background:linear-gradient(135deg,#8a6d3f,var(--gold) 55%,#d6b98a);color:#0a0a0a}
+.card,.about .photo,.g-grid button{border-radius:0;background:#0b0b0c}
+.card .lbl{font-family:var(--serif);font-weight:600;text-transform:uppercase;letter-spacing:.1em}
+.svc h3{font-family:var(--serif);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.phrase blockquote{font-family:var(--serif);font-weight:500;font-style:normal;text-transform:uppercase;letter-spacing:.02em}
+input,select,textarea{border-radius:2px;font-family:var(--sans);font-size:16px}
+#portafolio,#servicios,#contacto{background:linear-gradient(180deg,var(--black),#101012 45%,var(--black))}
+#sobre,#frase{background:radial-gradient(ellipse 60% 80% at 95% 50%,rgba(38,38,42,.8),transparent 65%),var(--ink)}
+footer{background:#050505}
+.mobile-menu{background:radial-gradient(ellipse at 80% 10%,#26262a,#050505 65%)}
+.about .photo img{filter:grayscale(.85) contrast(1.12) brightness(.95)}
+.hero-slide img{filter:contrast(1.08) saturate(.85)}
 </style>
 </head>
 <body>
@@ -383,7 +408,7 @@ footer{background:radial-gradient(ellipse 62% 130% at 50% 135%,rgba(122,14,36,.8
 </section>
 
 <section class="band">
-  <img class="bg" src="assets/rosa-foto.jpg" alt="Rosas rojas con luz dorada" loading="lazy">
+  <img class="bg" src="assets/hombre2.jpg" alt="Retrato masculino de noche con luces" loading="lazy">
   <div class="band-inner reveal">
     <h2>¿Listo para crear recuerdos inolvidables?</h2>
     <p>Agenda tu sesión y vivamos juntos la magia de la fotografía.</p>
